@@ -1,0 +1,12 @@
+{
+  "after_feedback": [
+    "d",
+    "e"
+  ],
+  "cold_start": [],
+  "initial_recommendations": [
+    "c",
+    "d",
+    "e"
+  ]
+}
